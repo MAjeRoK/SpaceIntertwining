@@ -8,15 +8,15 @@ One spaceman is Russian, another is Chinese. They have to help eachother in orde
 
 ```mermaid
 flowchart TB
-    subgraph "One Cosmos"
+    subgraph Cosmos [One Cosmos]
         direction TB
         
-        subgraph "Story 1: Russian Astronaut"
+        subgraph Story1 [Story 1: Russian Astronaut]
             R1[Problem A] --> R2[Action]
             R2 --> R3[Needs Help]
         end
         
-        subgraph "Story 2: Chinese Astronaut"
+        subgraph Story2 [Story 2: Chinese Astronaut]
             C1[Problem B] --> C2[Action]
             C2 --> C3[Needs Help]
         end
@@ -30,7 +30,7 @@ flowchart TB
     end
     
     style Rescue fill:#4CAF50,color:#fff
-    style "One Cosmos" fill:#1a1a2e,color:#fff,stroke:#16213e
-    style "Story 1: Russian Astronaut" fill:#2d3561,color:#fff
-    style "Story 2: Chinese Astronaut" fill:#c0504d,color:#fff
+    style Cosmos fill:#1a1a2e,color:#fff,stroke:#16213e
+    style Story1 fill:#2d3561,color:#fff
+    style Story2 fill:#c0504d,color:#fff
 ```
