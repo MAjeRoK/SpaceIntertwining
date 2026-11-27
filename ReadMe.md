@@ -30,7 +30,7 @@ flowchart TB
     end
     
     style Rescue fill:#4CAF50,color:#fff
-    style Cosmos fill:#1a1a2e,color:#fff,stroke:#16213e
+    style Cosmos fill:#d3d3d3,color:#fff,stroke:#16213e
     style Story1 fill:#2d3561,color:#fff
     style Story2 fill:#c0504d,color:#fff
 ```
