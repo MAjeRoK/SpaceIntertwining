@@ -34,3 +34,5 @@ flowchart TB
     style Story1 fill:#add8e6,color:#fff
     style Story2 fill:#c0504d,color:#fff
 ```
+
+Мы настроили Perforce и приехали на Марафон 12:00 MSK
